@@ -10,13 +10,13 @@ class Esdiag < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/elastic/esdiag/releases/download/0.17.2/esdiag-0.17.2-aarch64-apple-darwin.tar.gz"
-      sha256 "9d2c11265a803c65d5c0044dc4ba72a557dcae2bb0510b6e936095780105f9a3"
+      url "https://github.com/elastic/esdiag/releases/download/0.17.3/esdiag-0.17.3-aarch64-apple-darwin.tar.gz"
+      sha256 "c6539189fcf5e371a890195801fe2f5f144c567bb39d273dfa9686efdbc6a082"
     end
 
     on_intel do
-      url "https://github.com/elastic/esdiag/archive/refs/tags/0.17.2.tar.gz"
-      sha256 "a9117b20822db7a8cfcd56a4fa4d6ca6654e441130841bc48154630bcc72d484"
+      url "https://github.com/elastic/esdiag/archive/refs/tags/0.17.3.tar.gz"
+      sha256 "13a5847e80ba12ce10a16a67b0bae142c778976ccfeb98797446903f7a659ed9"
 
       depends_on "rust" => :build
     end
@@ -24,13 +24,13 @@ class Esdiag < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/elastic/esdiag/releases/download/0.17.2/esdiag-0.17.2-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "5c6564ef6d341667033de88ef946f4ce56b7e11d09e3447b42db976a7459b09a"
+      url "https://github.com/elastic/esdiag/releases/download/0.17.3/esdiag-0.17.3-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "886faffe4a0bca10b09d432129821aca749f8b981d2a054d93d74fe66192d581"
     end
 
     on_intel do
-      url "https://github.com/elastic/esdiag/releases/download/0.17.2/esdiag-0.17.2-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "e4a4f17c3f95711a18ecbf0e0721b73b17b833cd69d741a9645e3a29adc2eaba"
+      url "https://github.com/elastic/esdiag/releases/download/0.17.3/esdiag-0.17.3-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "5ab920a164867000523b92e570563071637a6f69c9f898a5856cf5f90b32e92e"
     end
   end
 
